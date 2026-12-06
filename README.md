@@ -21,12 +21,12 @@
 
 ## Книга 2 — «Жёлтый пояс»
 
-[Рабочая папка второй книги](book02-yellow-belt/README.md). Рукопись и практические материалы будут храниться отдельно от первой книги.
+[Отдельный репозиторий второй книги](https://github.com/musikfed/karate_LINUX_2). Рукопись, планы и задания жёлтого пояса хранятся только там.
 
 ## Дорожная карта серии
 
 [Все шесть поясов: темы, практические результаты, экзамен и дополнительная работа с LLM](docs/SERIES_ROADMAP.md).
 
-Книга 2: [состав глав](book02-yellow-belt/docs/CHAPTER_PLAN.md), [лабораторные работы](book02-yellow-belt/exercises/README.md), [растяжка и иллюстрации](book02-yellow-belt/docs/STRETCHING_PLAN.md).
+Книга 2: [состав глав](https://github.com/musikfed/karate_LINUX_2/blob/main/docs/CHAPTER_PLAN.md), [лабораторные работы](https://github.com/musikfed/karate_LINUX_2/tree/main/exercises), [растяжка и иллюстрации](https://github.com/musikfed/karate_LINUX_2/blob/main/docs/STRETCHING_PLAN.md).
 
 Технические понятия называются общепринятыми инженерными терминами. В каждой главе и каждой самостоятельной части главы — тематический эпиграф о дисциплине, воле и характере. Подлинные цитаты проверяются по источникам.
