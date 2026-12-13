@@ -1,22 +1,14 @@
-# Karate Linux — белый пояс
+# Karate Linux — лабораторные работы
 
-Автор: Греп Пайп.
+Автор: Греп Пайп (Grep Pipe).
 
-Публичные лабораторные работы к книге. Выполняйте задания на учебной системе. Ответы и рукопись здесь не публикуются.
+Единый публичный репозиторий заданий ко всем шести книгам. Рукописи и редакционные планы здесь не размещаются. Выполняйте задания только на собственных учебных системах; открытые ключи ответов отсутствуют.
 
-- [ch01.txt](exercises/ch01.txt)
-- [ch02.txt](exercises/ch02.txt)
-- [ch03.txt](exercises/ch03.txt)
-- [ch04.txt](exercises/ch04.txt)
-- [ch05.txt](exercises/ch05.txt)
-- [ch06.txt](exercises/ch06.txt)
-- [ch07.txt](exercises/ch07.txt)
-- [ch08.txt](exercises/ch08.txt)
-- [ch09.txt](exercises/ch09.txt)
-- [ch10.txt](exercises/ch10.txt)
-- [ch11.txt](exercises/ch11.txt)
-- [ch12.txt](exercises/ch12.txt)
-- [ch13.txt](exercises/ch13.txt)
-- [ch14.txt](exercises/ch14.txt)
-- [ch15.txt](exercises/ch15.txt)
-- [ch16.txt](exercises/ch16.txt)
+- [Книга 1. Белый пояс](book-01-white-belt) — 16 лабораторных работ
+- [Книга 2. Жёлтый пояс](book-02-yellow-belt) — 16 лабораторных работ
+- [Книга 3. Зелёный пояс](book-03-green-belt) — пока нет заданий
+- [Книга 4. Синий пояс](book-04-blue-belt) — пока нет заданий
+- [Книга 5. Коричневый пояс](book-05-brown-belt) — пока нет заданий
+- [Книга 6. Чёрный пояс](book-06-black-belt) — пока нет заданий
+
+Старый путь `exercises/chNN.txt` сохранён для читателей первого тома.
